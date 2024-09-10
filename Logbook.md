@@ -1,4 +1,2 @@
 # Gyroscopic stabilizer
 
-
-#Tilt Sensor
