@@ -1,1 +1,0 @@
-Connecting Tilt sensor to arduino
