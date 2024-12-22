@@ -1,9 +1,9 @@
 - Using the ATMEGA 328P microcontroller
 
 -Utilizing BOOTLOADER 
-https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/ 
-https://www.dfrobot.com/product-405.html
-https://www.dfrobot.com/product-405.html
+- https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/ 
+- https://www.dfrobot.com/product-405.html
+- https://www.dfrobot.com/product-405.html
 
 ------------/PinOut/ --------------
            ---------
