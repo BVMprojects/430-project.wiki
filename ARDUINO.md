@@ -7,7 +7,7 @@
 
 ------------/PinOut/ --------------
            ---------
-PB4 : MISO | 1   2 | +VCC : +5V
+- 1: PB4 : MISO     2:+VCC : +5V
 PB5 : SCK  | 3   4 | MOSI : PB3
 PB6 : RESET| 5   6 | GND
            ---------
