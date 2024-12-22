@@ -6,9 +6,9 @@
 - https://www.dfrobot.com/product-405.html
 
 ------------/PinOut/ --------------
-           ---------
+        
 - 1: PB4 : MISO     2:+VCC : +5V
-PB5 : SCK  | 3   4 | MOSI : PB3
-PB6 : RESET| 5   6 | GND
-           ---------
+- 3:PB5 : SCK       4: MOSI : PB3
+- 5:PB6 : RESET     6: GND
+          
 
